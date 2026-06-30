@@ -1,0 +1,10 @@
+Change Component Comment : Designator=PW4 Old Comment=PW4 New Comment=PWR SIM
+Change Component Designator: OldDesignator=PW3 NewDesignator=PWR GNSS
+Change Component Designator: OldDesignator=PW4 NewDesignator=D8
+Change Component Designator: OldDesignator=PW_BATIN NewDesignator=PWR_BAT
+Change Component Designator: OldDesignator=PWR MCU NewDesignator=PWR LORA
+Change Net Name : Old Net Name=NetPW1_1 New Net Name=NetPWR_BAT_1
+Change Net Name : Old Net Name=NetPW3_1 New Net Name=NetPWR GNSS_1
+Change Net Name : Old Net Name=NetPWR 1_1 New Net Name=NetPWR MCU_1
+Change Net Name : Old Net Name=NetPWR 2_1 New Net Name=NetPWR LORA_1
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component PWR MCU LED-CHIP-SM

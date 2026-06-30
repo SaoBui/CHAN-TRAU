@@ -1,0 +1,8 @@
+Change Component Designator: OldDesignator=PWR SIM NewDesignator=D8
+Added Pin To Net: NetName=+3.3V MCU 0 Pin=C45-2
+Added Pin To Net: NetName=+3.3V MCU 0 Pin=C46-2
+Added Pin To Net: NetName=+3.3V MCU 0 Pin=R47-2
+Added Pin To Net: NetName=+3.3V MCU 0 Pin=R52-2
+Added Pin To Net: NetName=+3.3V MCU 0 Pin=U5-2
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component L4 22uH
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component PWR MCU LED-CHIP-SM

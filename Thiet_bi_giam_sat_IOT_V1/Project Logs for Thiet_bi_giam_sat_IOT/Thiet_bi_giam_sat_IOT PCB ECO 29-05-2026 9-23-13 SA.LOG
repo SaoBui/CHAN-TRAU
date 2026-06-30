@@ -1,0 +1,4 @@
+Change Component Comment : Designator=PW4 Old Comment=Red, 2V, 140° New Comment=PW4
+Change Component Designator: OldDesignator=PW2 NewDesignator=PW3
+Change Component Designator: OldDesignator=PW4 NewDesignator=D8
+Change Net Name : Old Net Name=NetPW2_1 New Net Name=NetPW3_1

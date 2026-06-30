@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=+3V3 LORA Pin=C53-1
+Removed Pin From Net: NetName=+3V3 LORA Pin=C54-2
+Removed Pin From Net: NetName=+3V3 LORA Pin=C55-2
+Removed Pin From Net: NetName=+3V3 LORA Pin=C56-2
+Removed Pin From Net: NetName=RX1_ESP Pin=Q2-2
+Removed Pin From Net: NetName=TXD_MODULE_SIM Pin=Q2-3
+Change Component Comment : Designator=R62 Old Comment=1kO ±1% 125mW New Comment=10kO ±1% 125mW
+Added Pin To Net: NetName=+3.3V LORA Pin=C53-1
+Added Pin To Net: NetName=+3.3V LORA Pin=C54-2
+Added Pin To Net: NetName=+3.3V LORA Pin=C55-2
+Added Pin To Net: NetName=+3.3V LORA Pin=C56-2
+Added Pin To Net: NetName=TXD_MODULE_SIM Pin=Q2-2
+Added Pin To Net: NetName=RX1_ESP Pin=Q2-3
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C41 0.1uF 50V
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C43 22uF 25V
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C45 10uF 16V
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C48 820pF
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C50 10uF 25V
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C52 10uF 25V
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C55 100nF 10% 50V
+Added Member To Class: ClassName=Thiet_bi_giam_sat_IOT Member=Component C57 100nF 10% 50V
+Added Room: Name=Thiet_bi_giam_sat_IOT
